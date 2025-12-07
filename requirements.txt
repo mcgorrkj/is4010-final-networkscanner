@@ -1,0 +1,5 @@
+scapy
+typer
+rich
+mac-vendor-lookup
+pytest
