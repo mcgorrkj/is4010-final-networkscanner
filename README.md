@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Network Scanner CLI
 
 ![Tests](https://github.com/YOUR_USERNAME/is4010-final-network-scanner/actions/workflows/tests.yml/badge.svg)
@@ -60,3 +61,7 @@ The `AGENTS.md` file documents the usage of AI agents in the development of this
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
+=======
+# is4010-final-networkscanner
+Scans your home WI-FI network to find all connected devices
+>>>>>>> 49792d564b6dfd7ec6346549b04a4241ef9d970d
